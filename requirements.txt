@@ -1,0 +1,10 @@
+streamlit 
+skyfield 
+astropy 
+geopy
+pandas 
+numpy 
+matplotlib 
+requests 
+timezonefinder 
+ics
